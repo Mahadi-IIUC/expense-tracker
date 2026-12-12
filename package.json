@@ -1,0 +1,10 @@
+{
+  "name": "expense-tracker-cli",
+  "version": "1.0.0",
+  "description": "A simple command-line expense tracker built with Node.js",
+  "main": "expense-tracker.js",
+  "scripts": {
+    "start": "node expense-tracker.js"
+  },
+  "license": "MIT"
+}

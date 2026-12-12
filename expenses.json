@@ -1,0 +1,16 @@
+[
+  {
+    "id": 2,
+    "date": "2026-12-12",
+    "description": "Bus fare",
+    "amount": 5,
+    "category": "Other"
+  },
+  {
+    "id": 3,
+    "date": "2026-12-12",
+    "description": "Uni fee",
+    "amount": 200,
+    "category": "Other"
+  }
+]
